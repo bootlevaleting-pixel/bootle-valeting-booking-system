@@ -20,7 +20,7 @@ jobs:
           CONFIG=$(find project -name wrangler.toml -print -quit)
           echo "CONFIG=$CONFIG" >> "$GITHUB_ENV"
           sed -i 's/^name = .*/name = "bootle-valeting-api"/' "$CONFIG"
-          sed -i 's/REPLACE_WITH_CLOUDFLARE_D1_DATABASE_ID/8f7ef320-c756-46f5-84c5-0176c625d364/' "$CONFIG"
+          sed -i 's/REPLACE_WITH_CLOUDFLARE_D1_DATABASE_ID/59bc42c9-bfc4-4021-973a-5558af75f471/' "$CONFIG"
           sed -i 's#https://REPLACE-WITH-NEW-WORKER.workers.dev#https://bootle-valeting-api.bootle-valeting.workers.dev#' "$CONFIG"
 
       - name: Deploy to Cloudflare
